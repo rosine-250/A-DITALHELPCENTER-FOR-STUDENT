@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Help Center | Empowering Students</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --brand-blue: #0056b3;
+            --brand-red: #d9534f;
+            --brand-yellow: #ffc107;
+            --brand-black: #212529;
+        }
+        
+        body {
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .bg-brand-blue { background-color: var(--brand-blue); }
+        .text-brand-blue { color: var(--brand-blue); }
+        .bg-brand-red { background-color: var(--brand-red); }
+        .bg-brand-yellow { background-color: var(--brand-yellow); }
+        .bg-brand-black { background-color: var(--brand-black); }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+
+        .gradient-overlay {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7));
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <div class="w-10 h-10 bg-brand-blue rounded-lg flex items-center justify-center text-white mr-2">
+                        <i class="fas fa-laptop-code text-xl"></i>
+                    </div>
+                    <span class="font-bold text-xl tracking-tight">DIGITAL <span class="text-brand-blue">HELP CENTER</span></span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="hover:text-brand-blue px-3 py-2 font-medium">Home</a>
+                        <a href="#services" class="hover:text-brand-blue px-3 py-2 font-medium">Services</a>
+                        <a href="#about" class="hover:text-brand-blue px-3 py-2 font-medium">About Us</a>
+                        <a href="#register" class="bg-brand-blue text-white px-5 py-2 rounded-full font-medium hover:opacity-90 transition">Register Now</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button onclick="toggleMobileMenu()" class="text-gray-600 hover:text-brand-blue">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 px-4 py-4 space-y-2">
+            <a href="#home" class="block px-3 py-2 rounded-md hover:bg-gray-100">Home</a>
+            <a href="#services" class="block px-3 py-2 rounded-md hover:bg-gray-100">Services</a>
+            <a href="#about" class="block px-3 py-2 rounded-md hover:bg-gray-100">About Us</a>
+            <a href="#register" class="block px-3 py-2 text-brand-blue font-bold">Register Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-brand-black py-20 lg:py-32 text-white overflow-hidden">
+        <div class="absolute inset-0 opacity-20">
+            <svg class="w-full h-full" viewBox="0 0 100 100" preserveAspectRatio="none">
+                <path d="M0 0 L100 0 L100 100 L0 100 Z" fill="url(#grid)"></path>
+                <defs>
+                    <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse">
+                        <path d="M 10 0 L 0 0 0 10" fill="none" stroke="white" stroke-width="0.5"/>
+                    </pattern>
+                </defs>
+            </svg>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="lg:flex items-center">
+                <div class="lg:w-1/2 space-y-6">
+                    <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">
+                        Transform Your <span class="text-brand-yellow">Digital Future</span> Today.
+                    </h1>
+                    <p class="text-lg text-gray-300 max-w-lg">
+                        We help students master digital literacy, graphic design, and robotics to build professional portfolios and high-impact CVs.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#register" class="bg-brand-red px-8 py-3 rounded-md font-bold hover:scale-105 transition transform">Get Started</a>
+                        <a href="#services" class="border border-white px-8 py-3 rounded-md font-bold hover:bg-white hover:text-black transition">Our Services</a>
+                    </div>
+                </div>
+                <div class="hidden lg:block lg:w-1/2 mt-12 lg:mt-0">
+                    <div class="relative">
+                        <div class="absolute -top-4 -left-4 w-64 h-64 bg-brand-blue rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-blob"></div>
+                        <div class="absolute -bottom-8 -right-8 w-64 h-64 bg-brand-red rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-blob animation-delay-2000"></div>
+                        <div class="bg-gray-800 rounded-2xl p-6 shadow-2xl relative border border-gray-700">
+                             <div class="grid grid-cols-2 gap-4">
+                                <div class="bg-brand-blue p-4 rounded-xl text-center">
+                                    <i class="fas fa-robot text-3xl mb-2"></i>
+                                    <p class="text-sm font-semibold">Robotics</p>
+                                </div>
+                                <div class="bg-brand-red p-4 rounded-xl text-center">
+                                    <i class="fas fa-palette text-3xl mb-2"></i>
+                                    <p class="text-sm font-semibold">Design</p>
+                                </div>
+                                <div class="bg-brand-yellow text-black p-4 rounded-xl text-center">
+                                    <i class="fas fa-file-invoice text-3xl mb-2"></i>
+                                    <p class="text-sm font-semibold">Professional CV</p>
+                                </div>
+                                <div class="bg-white text-black p-4 rounded-xl text-center">
+                                    <i class="fas fa-desktop text-3xl mb-2"></i>
+                                    <p class="text-sm font-semibold">Literacy</p>
+                                </div>
+                             </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Our Premium Services</h2>
+                <div class="h-1.5 w-24 bg-brand-blue mx-auto rounded-full"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card p-8 bg-gray-50 rounded-2xl border-t-4 border-brand-blue shadow-sm">
+                    <div class="w-12 h-12 bg-blue-100 text-brand-blue rounded-lg flex items-center justify-center mb-6 text-xl">
+                        <i class="fas fa-mouse-pointer"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Digital Literacy</h3>
+                    <p class="text-gray-600">Master the basics and advanced concepts of computer use to navigate the modern digital landscape.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card p-8 bg-gray-50 rounded-2xl border-t-4 border-brand-red shadow-sm">
+                    <div class="w-12 h-12 bg-red-100 text-brand-red rounded-lg flex items-center justify-center mb-6 text-xl">
+                        <i class="fas fa-bezier-curve"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Graphic Design</h3>
+                    <p class="text-gray-600">Learn visual communication, branding, and modern design tools to create stunning visual content.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card p-8 bg-gray-50 rounded-2xl border-t-4 border-brand-yellow shadow-sm">
+                    <div class="w-12 h-12 bg-yellow-100 text-yellow-600 rounded-lg flex items-center justify-center mb-6 text-xl">
+                        <i class="fas fa-id-badge"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Professional CV</h3>
+                    <p class="text-gray-600">We help you craft professional CVs and portfolios that catch the eye of top employers.</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card p-8 bg-gray-50 rounded-2xl border-t-4 border-brand-blue shadow-sm">
+                    <div class="w-12 h-12 bg-blue-100 text-brand-blue rounded-lg flex items-center justify-center mb-6 text-xl">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Robotics</h3>
+                    <p class="text-gray-600">Dive into the world of automation and engineering through our specialized robotics training.</p>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card p-8 bg-gray-50 rounded-2xl border-t-4 border-brand-red shadow-sm">
+                    <div class="w-12 h-12 bg-red-100 text-brand-red rounded-lg flex items-center justify-center mb-6 text-xl">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Professional Ethics</h3>
+                    <p class="text-gray-600">Understand the essential standards and behaviors required in a professional workspace.</p>
+                </div>
+                <!-- Service 6 -->
+                <div class="service-card p-8 bg-gray-50 rounded-2xl border-t-4 border-brand-yellow shadow-sm">
+                    <div class="w-12 h-12 bg-yellow-100 text-yellow-600 rounded-lg flex items-center justify-center mb-6 text-xl">
+                        <i class="fas fa-file-powerpoint"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">PowerPoint Design</h3>
+                    <p class="text-gray-600">Create high-impact presentations that deliver your message effectively and professionally.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-brand-black text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:flex items-center gap-12">
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl font-bold mb-6">Our Mission</h2>
+                    <p class="text-gray-300 text-lg leading-relaxed mb-6">
+                        We are a digital help center dedicated to student success. Our mission is to bridge the gap between education and the professional world by providing students with the skills they need to excel in the digital age.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-brand-yellow mr-3"></i>
+                            Expert-led training in Graphic Design & Robotics
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-brand-yellow mr-3"></i>
+                            Career development and CV optimization
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-brand-yellow mr-3"></i>
+                            Practical computer skills for everyday use
+                        </li>
+                    </ul>
+                </div>
+                <div class="lg:w-1/2 mt-12 lg:mt-0 grid grid-cols-2 gap-4">
+                    <div class="p-8 bg-gray-800 rounded-xl text-center">
+                        <div class="text-4xl font-bold text-brand-blue mb-2">100%</div>
+                        <div class="text-sm text-gray-400">Student Satisfaction</div>
+                    </div>
+                    <div class="p-8 bg-gray-800 rounded-xl text-center">
+                        <div class="text-4xl font-bold text-brand-red mb-2">5+</div>
+                        <div class="text-sm text-gray-400">Core Disciplines</div>
+                    </div>
+                    <div class="p-8 bg-gray-800 rounded-xl text-center">
+                        <div class="text-4xl font-bold text-brand-yellow mb-2">24/7</div>
+                        <div class="text-sm text-gray-400">Support Access</div>
+                    </div>
+                    <div class="p-8 bg-gray-800 rounded-xl text-center">
+                        <div class="text-4xl font-bold text-white mb-2">Top</div>
+                        <div class="text-sm text-gray-400">Industry Standards</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="register" class="py-20 bg-gray-50">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden">
+                <div class="bg-brand-blue py-8 px-10 text-white text-center">
+                    <h2 class="text-2xl font-bold">Student Registration</h2>
+                    <p class="opacity-80">Kwiyandikisha ngo utangire kwiga natwe</p>
+                </div>
+                <form id="regForm" class="p-10 space-y-6" onsubmit="handleRegistration(event)">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Full Name</label>
+                            <input type="text" required class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue outline-none transition" placeholder="Amazina yose">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Email Address</label>
+                            <input type="email" required class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue outline-none transition" placeholder="Email yawe">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">Interested Service</label>
+                        <select class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue outline-none transition">
+                            <option>Digital Literacy</option>
+                            <option>Graphic Design</option>
+                            <option>Robotics</option>
+                            <option>CV & Portfolio Making</option>
+                            <option>PowerPoint Presentation</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold mb-2">Message (Optional)</label>
+                        <textarea class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:border-brand-blue focus:ring-2 focus:ring-brand-blue outline-none transition" rows="4" placeholder="Icyo wifuza kutubwira..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-brand-blue text-white py-4 rounded-lg font-bold hover:bg-opacity-90 transition shadow-lg">Submit Application</button>
+                </form>
+                <div id="successMessage" class="hidden p-10 text-center text-green-600 font-bold">
+                    <i class="fas fa-check-circle text-5xl mb-4"></i>
+                    <p class="text-xl">Application Sent Successfully!</p>
+                    <p class="text-sm font-normal text-gray-500 mt-2">Tuzakuvugisha vuba aha.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-black text-white pt-16 pb-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Digital Help Center</h3>
+                    <p class="text-gray-400 mb-6">Empowering the next generation with cutting-edge digital skills and professional ethics.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-brand-blue transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-brand-blue transition"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-brand-blue transition"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Contact Information</h3>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt text-brand-yellow mr-4"></i>
+                            0795063156
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-brand-yellow mr-4"></i>
+                            u.rosine250@gmail.com
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt text-brand-yellow mr-4"></i>
+                            KN 32st, Kigali
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-6">Quick Links</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-white">Home</a></li>
+                        <li><a href="#services" class="hover:text-white">Our Services</a></li>
+                        <li><a href="#about" class="hover:text-white">Mission</a></li>
+                        <li><a href="#register" class="hover:text-white">Registration</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm">
+                &copy; <span id="year"></span> Digital Help Center for Students. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        function handleRegistration(e) {
+            e.preventDefault();
+            const form = document.getElementById('regForm');
+            const success = document.getElementById('successMessage');
+            
+            form.classList.add('hidden');
+            success.classList.remove('hidden');
+            
+            // In a real application, you would send this data to a server here
+            setTimeout(() => {
+                success.classList.add('hidden');
+                form.classList.remove('hidden');
+                form.reset();
+            }, 5000);
+        }
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
